@@ -186,7 +186,7 @@ class SATSolver:
 
 if __name__ == "__main__":
     parser = ArgumentParser()
-    parser.add_argument("-i", "--input", required=True,default="instances/input.in",type=str, help="Vstupný súbor instance.")
+    parser.add_argument("-i", "--input", required=True,default="Instances/input-solvable.in",type=str, help="Vstupný súbor instance.")
     parser.add_argument("-o", "--output", default="formula.cnf",type=str, help="Výstupný CNF súbor.")
     parser.add_argument("-s", "--solver", default="glucose-syrup",type=str, help="SAT solver.")
     parser.add_argument("-v","--verb",default=0,type=int,choices=range(0,2),help="Úroveň podrobnosti informácií Sat solvera.")
