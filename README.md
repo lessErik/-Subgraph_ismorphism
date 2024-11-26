@@ -234,7 +234,8 @@ SATISFIABLE/UNSATISFIABLE, which tells us whether we found a subgraph of graph G
 If the result is SATISFIABLE, the values of the vertices from graphs G and H that were mapped to each other will also be printed.
 
 ## Experiments
-  Time was measured via the Glucose SAT solver, which displays real time and cpu time it took to produced an output.  
+  Time was measured via the Glucose SAT solver, which displays real time and cpu time it took to produced an output.
+  Experiments were on complete graph G.
     
   | Verices of G | Vertices of H | Edges of H   |Number of variables | Number of clauses|Time|
 |  --------  |  -------  |  -------  |-------  |-------  |-------  |
